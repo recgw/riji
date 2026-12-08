@@ -101,7 +101,7 @@ fun ListenDropdownMenu(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.content_copy_24px),
-                                    contentDescription = stringResource(R.string.ui_copy_link),
+                                    contentDescription = "Copy Link",
                                     modifier = Modifier.size(16.dp)
                                 )
                             }
@@ -117,27 +117,36 @@ fun ListenDropdownMenu(
 fun ListenChip(
     onClick: () -> Unit,
     containerColor: Color,
-    contentColor: Color
+    contentColor: Color,
+    scale: Float = 1f,
+    modifier: Modifier = Modifier
 ) {
+    val labelStyle = MaterialTheme.typography.labelSmall
     Surface(
         onClick = onClick,
         shape = CircleShape,
         color = containerColor,
-        contentColor = contentColor
+        contentColor = contentColor,
+        modifier = modifier
     ) {
         Row(
-            modifier = Modifier.padding(start = 8.dp, top = 4.dp, end = 12.dp, bottom = 4.dp),
+            modifier = Modifier.padding(
+                start = 8.dp * scale,
+                top = 4.dp * scale,
+                end = 12.dp * scale,
+                bottom = 4.dp * scale
+            ),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(4.dp)
+            horizontalArrangement = Arrangement.spacedBy(4.dp * scale)
         ) {
             Icon(
                 painter = painterResource(R.drawable.music_note_24px),
                 contentDescription = null,
-                modifier = Modifier.size(14.dp)
+                modifier = Modifier.size(14.dp * scale)
             )
             Text(
-                text = stringResource(R.string.ui_listen),
-                style = MaterialTheme.typography.labelSmall,
+                text = "Listen",
+                style = labelStyle.copy(fontSize = labelStyle.fontSize * scale),
                 fontWeight = FontWeight.Medium
             )
         }

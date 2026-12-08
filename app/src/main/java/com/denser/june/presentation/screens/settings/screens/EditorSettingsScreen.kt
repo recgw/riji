@@ -11,15 +11,11 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.denser.june.core.R
-import com.denser.june.presentation.components.JuneAppBarType
-import com.denser.june.presentation.components.JuneTopAppBar
+import com.denser.june.presentation.components.*
 import com.denser.june.presentation.navigation.AppNavigator
+import com.denser.june.presentation.navigation.LocalIsDockedSecondaryPane
 import com.denser.june.presentation.screens.settings.components.SettingSection
-import com.denser.june.presentation.screens.settings.tiles.AlwaysOpenNewNoteTile
-import com.denser.june.presentation.screens.settings.tiles.EditorDirectionTile
-import com.denser.june.presentation.screens.settings.tiles.KeyboardAutocorrectTile
-import com.denser.june.presentation.screens.settings.tiles.KeyboardCapitalizationTile
-import com.denser.june.presentation.screens.settings.tiles.MarkdownEditorTile
+import com.denser.june.presentation.screens.settings.tiles.*
 import org.koin.compose.koinInject
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -28,7 +24,9 @@ fun EditorSettingsScreen() {
     val navigator = koinInject<AppNavigator>()
     val scrollBehavior = TopAppBarDefaults.enterAlwaysScrollBehavior()
 
-    Scaffold(
+    val isDockedSecondaryPane = LocalIsDockedSecondaryPane.current
+
+    JuneScaffold(
         modifier = Modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
         topBar = {
             JuneTopAppBar(
@@ -36,16 +34,16 @@ fun EditorSettingsScreen() {
                 scrollBehavior = scrollBehavior,
                 title = { Text(text = stringResource(R.string.ui_editor)) },
                 navigationIcon = {
-                    JuneBackButton(onClick = { navigator.navigateBack() })
+                    if (!isDockedSecondaryPane) {
+                        JuneBackButton(onClick = { navigator.navigateBack() })
+                    }
                 }
             )
         }
     ) { innerPadding ->
         LazyColumn(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(top = innerPadding.calculateTopPadding()),
-            contentPadding = PaddingValues(bottom = innerPadding.calculateBottomPadding())
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = innerPadding
         ) {
             item {
                 SettingSection {

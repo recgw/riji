@@ -4,6 +4,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -14,13 +15,13 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.IconToggleButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.SuggestionChip
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -40,6 +41,9 @@ import com.denser.hyphen.model.MarkupStyle
 import com.denser.hyphen.model.TriggerState
 import com.denser.hyphen.state.HyphenTextState
 import com.denser.june.core.R
+import com.denser.june.core.domain.model.Tag
+import com.denser.june.presentation.components.tags.TagPill
+import com.denser.june.presentation.components.tags.rememberResolvedTags
 import com.denser.june.presentation.utils.TagUiUtils
 
 @Composable
@@ -49,6 +53,7 @@ fun EditorToolbar(
     activeTrigger: TriggerState? = null,
     tagSuggestions: List<String> = emptyList(),
     currentTags: List<String> = emptyList(),
+    availableTags: List<Tag> = emptyList(),
     onTagSelect: (tag: String) -> Unit = {},
 ) {
     val triggerPrefix = activeTrigger?.config?.trigger
@@ -72,6 +77,7 @@ fun EditorToolbar(
                         trigger = activeTrigger,
                         tagSuggestions = tagSuggestions,
                         currentTags = currentTags,
+                        availableTags = availableTags,
                         hyphenState = state,
                         onTagSelect = onTagSelect,
                     )
@@ -127,11 +133,12 @@ private fun TagChipsContent(
     trigger: TriggerState,
     tagSuggestions: List<String>,
     currentTags: List<String>,
+    availableTags: List<Tag>,
     hyphenState: HyphenTextState,
     onTagSelect: (tag: String) -> Unit,
 ) {
     val prefix = trigger.config.trigger
-    val query  = trigger.query.trim()
+    val query = trigger.query.trim()
     val fullTag = "$prefix$query"
 
     val combinedSuggestions = remember(tagSuggestions, currentTags) {
@@ -143,6 +150,7 @@ private fun TagChipsContent(
             .filter { it.startsWith(prefix) }
             .filter { query.isBlank() || it.removePrefix(prefix).contains(query, ignoreCase = true) }
     }
+    val resolvedSuggestions = rememberResolvedTags(filtered, availableTags)
 
     val showCreate = query.isNotBlank() &&
             filtered.none { it.equals(fullTag, ignoreCase = true) }
@@ -154,19 +162,19 @@ private fun TagChipsContent(
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        filtered.forEach { tag ->
-            FilterChip(
-                selected = false,
+        resolvedSuggestions.forEach { resolvedTag ->
+            val cleanId = resolvedTag.name.removePrefix(prefix)
+            TagPill(
+                tag = resolvedTag,
+                avatarSize = 18.dp,
                 onClick = {
-                    onTagSelect(tag)
+                    onTagSelect(resolvedTag.name)
                     hyphenState.completeMention(
-                        id = tag.removePrefix(prefix),
-                        display = tag.removePrefix(prefix),
+                        id = cleanId,
+                        display = cleanId,
                         trigger = trigger,
                     )
-                },
-                label = { Text(tag, fontSize = 13.sp) },
-                shape = RoundedCornerShape(8.dp),
+                }
             )
         }
 
@@ -200,7 +208,7 @@ private fun TagChipsContent(
                 },
                 colors = TagUiUtils.getTagSuggestionChipColors(fullTag),
                 border = null,
-                shape = RoundedCornerShape(8.dp),
+                shape = CircleShape,
             )
         }
     }

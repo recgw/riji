@@ -14,13 +14,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.denser.june.core.R
-import com.denser.june.core.media.exif.model.AudioMetadata
-import com.denser.june.core.media.exif.model.MediaMetadata
-import com.denser.june.core.media.exif.model.PhotoMetadata
-import com.denser.june.core.media.exif.model.VideoMetadata
-import com.denser.june.presentation.components.JuneConnectedItem
-import com.denser.june.presentation.components.JuneConnectedItemShape
-import com.denser.june.presentation.components.JuneConnectedList
+import com.denser.june.core.media.exif.model.*
+import com.denser.june.presentation.components.*
 import java.io.File
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
@@ -235,6 +230,7 @@ fun MediaDetailsList(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun MediaSpecsRow(
     specs: List<String>,
@@ -246,12 +242,13 @@ private fun MediaSpecsRow(
             .fillMaxWidth()
             .clip(JuneConnectedItemShape)
     ) {
-        Row(
+        FlowRow(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 20.dp, vertical = 14.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.SpaceBetween
+                .padding(horizontal = 16.dp, vertical = 14.dp),
+            horizontalArrangement = Arrangement.Start,
+            verticalArrangement = Arrangement.spacedBy(6.dp),
+            itemVerticalAlignment = Alignment.CenterVertically
         ) {
             specs.forEachIndexed { index, spec ->
                 Text(
@@ -262,8 +259,9 @@ private fun MediaSpecsRow(
                 if (index < specs.lastIndex) {
                     Box(
                         modifier = Modifier
-                            .height(6.dp)
-                            .width(1.5.dp)
+                            .padding(horizontal = 10.dp)
+                            .height(12.dp)
+                            .width(1.dp)
                             .background(MaterialTheme.colorScheme.outlineVariant)
                     )
                 }

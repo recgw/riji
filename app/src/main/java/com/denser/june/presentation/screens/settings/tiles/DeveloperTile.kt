@@ -1,19 +1,17 @@
 package com.denser.june.presentation.screens.settings.tiles
 
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import coil.ImageLoader
-import coil.compose.AsyncImage
 import com.denser.june.core.R
 import com.denser.june.core.utils.Constants
+import com.denser.june.presentation.components.JuneAvatar
 import org.koin.compose.koinInject
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
@@ -38,17 +36,12 @@ fun DeveloperTile() {
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.fillMaxWidth()
             ) {
-                AsyncImage(
-                    model = Constants.DEVELOPER_IMAGE,
+                JuneAvatar(
+                    size = 48.dp,
+                    contentDescription = "Developer Profile Picture",
+                    imageModel = Constants.DEVELOPER_IMAGE,
                     imageLoader = imageLoader,
-                    contentDescription = stringResource(R.string.ui_developer_avatar),
-                    placeholder = painterResource(R.drawable.person_24px_fill),
-                    error = painterResource(R.drawable.person_24px_fill),
-                    fallback = painterResource(R.drawable.person_24px_fill),
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier
-                        .size(48.dp)
-                        .clip(CircleShape)
+                    iconRes = R.drawable.person_24px_fill
                 )
                 Spacer(modifier = Modifier.width(16.dp))
                 Column(
@@ -61,7 +54,7 @@ fun DeveloperTile() {
                         color = MaterialTheme.colorScheme.onSurface
                     )
                     Text(
-                        text = stringResource(R.string.ui_developer),
+                        text = "Developer",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )

@@ -50,8 +50,8 @@ fun ActiveJournalSongBar(
         JuneActionSheet(
             onDismiss = { showRemoveConfirm = false },
             onConfirm = onRemove,
-            title = stringResource(R.string.ui_remove_from_journal_title),
-            description = stringResource(R.string.ui_remove_song_desc),
+            title = stringResource(R.string.remove_from_journal_title),
+            description = stringResource(R.string.remove_from_journal_desc),
             confirmButtonText = stringResource(R.string.action_remove),
             icon = R.drawable.delete_24px,
             isDestructive = true
@@ -64,12 +64,11 @@ fun ActiveJournalSongBar(
     val durationStr = durationMs?.toSongDurationString()
 
     val editLabel = stringResource(R.string.action_edit)
-    val removeCd = stringResource(R.string.ui_remove_from_journal)
-    val editCd = stringResource(R.string.ui_edit_details)
-    val trimCd = stringResource(R.string.ui_trim_clip)
-    val trimLabel = stringResource(R.string.ui_trim)
+    val removeCd = stringResource(R.string.cd_remove_from_journal)
+    val editDetailsCd = stringResource(R.string.edit_details)
+    val trimLabel = stringResource(R.string.trim)
 
-    val connectedActions = remember(onEdit, onTrim, editLabel, removeCd, editCd, trimCd, trimLabel) {
+    val connectedActions = remember(onEdit, onTrim, editLabel, removeCd, editDetailsCd, trimLabel) {
         listOf(
             ConnectedBarAction(
                 iconRes = R.drawable.delete_24px,
@@ -81,13 +80,13 @@ fun ActiveJournalSongBar(
             ConnectedBarAction(
                 iconRes = R.drawable.edit_24px,
                 label = editLabel,
-                contentDescription = editCd,
+                contentDescription = editDetailsCd,
                 onClick = onEdit
             ),
             ConnectedBarAction(
                 iconRes = R.drawable.more_time_24px,
                 label = trimLabel,
-                contentDescription = trimCd,
+                contentDescription = "Trim Clip",
                 onClick = onTrim
             )
         )

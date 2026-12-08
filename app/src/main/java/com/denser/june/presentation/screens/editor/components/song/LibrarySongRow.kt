@@ -46,8 +46,8 @@ fun LibrarySongRow(
         JuneActionSheet(
             onDismiss = { showDeleteConfirm = false },
             onConfirm = onRemove,
-            title = stringResource(R.string.ui_remove_song_title),
-            description = "Are you sure you want to remove \"${song.title}\" from your library?",
+            title = stringResource(R.string.remove_song_title),
+            description = stringResource(R.string.remove_song_named_desc, song.title),
             confirmButtonText = stringResource(R.string.action_remove),
             icon = R.drawable.delete_24px,
             isDestructive = true
@@ -108,7 +108,7 @@ fun LibrarySongRow(
                             painter = painterResource(
                                 if (isLocal) R.drawable.folder_open_24px else R.drawable.link_24px
                             ),
-                            contentDescription = if (isLocal) stringResource(R.string.ui_local_file) else stringResource(R.string.ui_link),
+                            contentDescription = if (isLocal) "Local file" else "Link",
                             modifier = Modifier.size(13.dp),
                             tint = if (isLocal) MaterialTheme.colorScheme.onSecondaryContainer else MaterialTheme.colorScheme.onTertiaryContainer
                         )
@@ -166,7 +166,7 @@ fun LibrarySongRow(
                 IconButton(onClick = { showMenu = true }) {
                     Icon(
                         painter = painterResource(R.drawable.more_vert_24px),
-                        contentDescription = stringResource(R.string.ui_options),
+                        contentDescription = "Options",
                         tint = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
@@ -179,7 +179,7 @@ fun LibrarySongRow(
                     offset = DpOffset(x = 0.dp, y = 4.dp)
                 ) {
                     JuneDropdownMenuItem(
-                        text = { Text(stringResource(R.string.ui_trim_clip)) },
+                        text = { Text("Trim Clip") },
                         onClick = {
                             showMenu = false
                             onClick()
@@ -193,7 +193,7 @@ fun LibrarySongRow(
                     )
 
                     JuneDropdownMenuItem(
-                        text = { Text(stringResource(R.string.ui_edit_details)) },
+                        text = { Text("Edit Details") },
                         onClick = {
                             showMenu = false
                             onEdit()
@@ -209,7 +209,7 @@ fun LibrarySongRow(
                     JuneDropdownMenuItem(
                         text = {
                             Text(
-                                text = stringResource(R.string.ui_remove_from_library),
+                                text = "Remove from Library",
                                 color = MaterialTheme.colorScheme.error
                             )
                         },
