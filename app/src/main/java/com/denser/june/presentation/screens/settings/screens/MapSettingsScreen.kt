@@ -409,7 +409,7 @@ fun MapSettingsScreen() {
                                 )
                                 Spacer(modifier = Modifier.height(8.dp))
                                 Text(
-                                    text = "$providerName not configured",
+                                    text = stringResource(R.string.ui_not_configured, providerName),
                                     style = MaterialTheme.typography.titleSmall,
                                     fontWeight = FontWeight.Bold,
                                     color = previewOnSurfaceColor

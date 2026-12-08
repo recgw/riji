@@ -38,7 +38,7 @@ fun DeveloperTile() {
             ) {
                 JuneAvatar(
                     size = 48.dp,
-                    contentDescription = "Developer Profile Picture",
+                    contentDescription = stringResource(R.string.ui_developer_avatar),
                     imageModel = Constants.DEVELOPER_IMAGE,
                     imageLoader = imageLoader,
                     iconRes = R.drawable.person_24px_fill
@@ -54,7 +54,7 @@ fun DeveloperTile() {
                         color = MaterialTheme.colorScheme.onSurface
                     )
                     Text(
-                        text = "Developer",
+                        text = stringResource(R.string.ui_developer),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )

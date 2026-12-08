@@ -153,7 +153,7 @@ fun combineDateAndTime(date: LocalDate, time: LocalTime?): Long {
 }
 
 fun getTodayAtMidnight(): Long {
-    return LocalDate.now()
+    return AppTimeZone.today()
         .atStartOfDay(AppTimeZone.zone)
         .toInstant()
         .toEpochMilli()

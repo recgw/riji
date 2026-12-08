@@ -115,7 +115,7 @@ fun TimelineYearCalendarPage(
 ) {
     val locale = LocalLocale.current.platformLocale
     val colorScheme = MaterialTheme.colorScheme
-    val today = remember { LocalDate.now() }
+    val today = remember { AppTimeZone.today() }
     val entryDates = remember(journals) {
         if (journals.isEmpty()) emptySet() else journals.mapTo(mutableSetOf()) { it.dateTime.toLocalDate() }
     }

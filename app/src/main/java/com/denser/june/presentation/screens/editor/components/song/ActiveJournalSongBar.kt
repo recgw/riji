@@ -67,8 +67,9 @@ fun ActiveJournalSongBar(
     val removeCd = stringResource(R.string.cd_remove_from_journal)
     val editDetailsCd = stringResource(R.string.edit_details)
     val trimLabel = stringResource(R.string.trim)
+    val trimCd = stringResource(R.string.ui_trim_clip)
 
-    val connectedActions = remember(onEdit, onTrim, editLabel, removeCd, editDetailsCd, trimLabel) {
+    val connectedActions = remember(onEdit, onTrim, editLabel, removeCd, editDetailsCd, trimLabel, trimCd) {
         listOf(
             ConnectedBarAction(
                 iconRes = R.drawable.delete_24px,
@@ -86,7 +87,7 @@ fun ActiveJournalSongBar(
             ConnectedBarAction(
                 iconRes = R.drawable.more_time_24px,
                 label = trimLabel,
-                contentDescription = "Trim Clip",
+                contentDescription = trimCd,
                 onClick = onTrim
             )
         )

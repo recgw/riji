@@ -53,7 +53,7 @@ val junePlusSections: List<PlusSection>
     get() = listOf(
         PlusSection(
             title = stringResource(R.string.ui_plus_unlock_all),
-            description = "Keep your most personal journals tucked away in a private vault, and secure your app with pattern gesture or password locks.",
+            description = stringResource(R.string.ui_plus_unlock_all_desc),
             iconRes = R.drawable.lock_24px_fill,
             shape = MaterialShapes.Ghostish.toShape(),
             containerColor = MaterialTheme.colorScheme.primaryContainer,
@@ -61,7 +61,7 @@ val junePlusSections: List<PlusSection>
         ),
         PlusSection(
             title = stringResource(R.string.ui_plus_more_custom),
-            description = "Make journaling personal with live variable font controls, handpicked typefaces, per-entry custom color palettes, and styled map accents.",
+            description = stringResource(R.string.ui_plus_more_custom_desc),
             iconRes = R.drawable.palette_24px_fill,
             shape = MaterialShapes.Sunny.toShape(),
             containerColor = MaterialTheme.colorScheme.secondaryContainer,
@@ -69,7 +69,7 @@ val junePlusSections: List<PlusSection>
         ),
         PlusSection(
             title = stringResource(R.string.ui_plus_support_dev),
-            description = "Born out of love and handcrafted by a solo indie developer. Your one-time purchase directly funds continuous improvements and future updates.",
+            description = stringResource(R.string.ui_plus_support_dev_desc),
             iconRes = R.drawable.favorite_24px_fill,
             shape = MaterialShapes.Flower.toShape(),
             containerColor = MaterialTheme.colorScheme.tertiaryContainer,

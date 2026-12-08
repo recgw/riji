@@ -157,7 +157,14 @@ fun PaletteTabContent(
                         )
 
                         val label = if (mediaThemeItem.variantLabel.isNotBlank()) {
-                            mediaThemeItem.variantLabel
+                            when (mediaThemeItem.variantLabel) {
+                                "Cover Cohesion" -> stringResource(R.string.ui_palette_cover_cohesion)
+                                "Dominant Wash" -> stringResource(R.string.ui_palette_dominant_wash)
+                                "Vibrant Detail" -> stringResource(R.string.ui_palette_vibrant_detail)
+                                "Pop Accent" -> stringResource(R.string.ui_palette_pop_accent)
+                                "Muted Harmony" -> stringResource(R.string.ui_palette_muted_harmony)
+                                else -> mediaThemeItem.variantLabel
+                            }
                         } else {
                             mediaThemeItem.sourceLabel
                         }

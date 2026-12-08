@@ -101,7 +101,7 @@ fun ListenDropdownMenu(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.content_copy_24px),
-                                    contentDescription = "Copy Link",
+                                    contentDescription = stringResource(R.string.ui_copy_link),
                                     modifier = Modifier.size(16.dp)
                                 )
                             }
@@ -145,7 +145,7 @@ fun ListenChip(
                 modifier = Modifier.size(14.dp * scale)
             )
             Text(
-                text = "Listen",
+                text = stringResource(R.string.ui_listen),
                 style = labelStyle.copy(fontSize = labelStyle.fontSize * scale),
                 fontWeight = FontWeight.Medium
             )

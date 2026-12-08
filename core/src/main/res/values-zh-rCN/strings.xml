@@ -784,4 +784,15 @@
     <plurals name="entries_count">
         <item quantity="other">%1$d 篇</item>
     </plurals>
+    <string name="ui_not_configured">%1$s 未配置</string>
+    <string name="ui_seconds_count">%1$d 秒</string>
+    <string name="ui_preview_15s">15 秒预览</string>
+    <string name="ui_plus_unlock_all_desc">把最私密的日记收进私人保险库，并用图案手势或密码锁保护应用。</string>
+    <string name="ui_plus_more_custom_desc">用实时可变字体控制、精选字体、单篇自定义配色和地图风格点缀，让记录更有个人色彩。</string>
+    <string name="ui_plus_support_dev_desc">由一位独立开发者用心手工打造。你的一次性购买将直接支持持续改进与后续更新。</string>
+    <string name="ui_palette_cover_cohesion">封面协调</string>
+    <string name="ui_palette_dominant_wash">主色铺陈</string>
+    <string name="ui_palette_vibrant_detail">鲜活细节</string>
+    <string name="ui_palette_pop_accent">亮色点缀</string>
+    <string name="ui_palette_muted_harmony">柔和和谐</string>
 </resources>

@@ -817,4 +817,15 @@
     <string name="ui_mark_undone">Mark as Undone</string>
     <string name="ui_hide_password">Hide password</string>
     <string name="ui_show_password">Show password</string>
+    <string name="ui_not_configured">%1$s not configured</string>
+    <string name="ui_seconds_count">%1$d seconds</string>
+    <string name="ui_preview_15s">15s Preview</string>
+    <string name="ui_plus_unlock_all_desc">Keep your most personal journals tucked away in a private vault, and secure your app with pattern gesture or password locks.</string>
+    <string name="ui_plus_more_custom_desc">Make journaling personal with live variable font controls, handpicked typefaces, per-entry custom color palettes, and styled map accents.</string>
+    <string name="ui_plus_support_dev_desc">Born out of love and handcrafted by a solo indie developer. Your one-time purchase directly funds continuous improvements and future updates.</string>
+    <string name="ui_palette_cover_cohesion">Cover Cohesion</string>
+    <string name="ui_palette_dominant_wash">Dominant Wash</string>
+    <string name="ui_palette_vibrant_detail">Vibrant Detail</string>
+    <string name="ui_palette_pop_accent">Pop Accent</string>
+    <string name="ui_palette_muted_harmony">Muted Harmony</string>
 </resources>

@@ -175,7 +175,7 @@ fun AddSongScreen(
                                 ) {
                                     Icon(
                                         painter = painterResource(R.drawable.link_24px),
-                                        contentDescription = "Song Link"
+                                        contentDescription = stringResource(R.string.ui_song_link)
                                     )
                                 }
 
@@ -188,7 +188,7 @@ fun AddSongScreen(
                                 ) {
                                     Icon(
                                         painter = painterResource(R.drawable.folder_open_24px),
-                                        contentDescription = "Pick Local File"
+                                        contentDescription = stringResource(R.string.ui_pick_local_file)
                                     )
                                 }
                             }
@@ -204,7 +204,7 @@ fun AddSongScreen(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.delete_24px),
-                                    contentDescription = "Remove from Library",
+                                    contentDescription = stringResource(R.string.ui_remove_from_library),
                                     tint = MaterialTheme.colorScheme.error
                                 )
                             }

@@ -169,7 +169,7 @@ fun JuneSongPlayerCard(
                         RestrictedAsyncImage(
                             imageUrl = details.thumbnailUrl,
                             localPath = details.localThumbnailPath,
-                            contentDescription = "Album Art",
+                            contentDescription = stringResource(R.string.ui_album_art),
                             iconSize = 32.dp * scale,
                             iconTint = themeColors.onSurfaceVariant.copy(alpha = 0.5f),
                             modifier = Modifier.fillMaxSize()

@@ -138,7 +138,7 @@ fun DurationPickerBottomSheet(
                     val alpha = (1f - (pageOffset * 0.35f)).coerceIn(0.3f, 1f)
                     val scale = (1f - (pageOffset * 0.06f)).coerceIn(0.88f, 1f)
 
-                    val label = "$sec seconds"
+                    val label = stringResource(R.string.ui_seconds_count, sec)
 
                     Box(
                         modifier = Modifier
