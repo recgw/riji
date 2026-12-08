@@ -139,7 +139,7 @@ fun PrivacySecuritySettingsScreen() {
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.info_24px),
-                                    contentDescription = "Permission Details",
+                                    contentDescription = stringResource(R.string.ui_permission_details),
                                     modifier = Modifier.size(20.dp),
                                     tint = MaterialTheme.colorScheme.primary
                                 )

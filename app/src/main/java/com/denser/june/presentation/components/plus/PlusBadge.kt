@@ -1,5 +1,7 @@
 package com.denser.june.presentation.components.plus
 
+import androidx.compose.ui.res.stringResource
+import com.denser.june.core.R
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
@@ -38,7 +40,7 @@ fun PlusBadge(
         ) {
             Icon(
                 painter = painterResource(UiUtils.PLUS_ICON_RES),
-                contentDescription = "Plus",
+                contentDescription = stringResource(R.string.ui_plus),
                 modifier = Modifier.size(iconSize),
                 tint = contentColor
             )

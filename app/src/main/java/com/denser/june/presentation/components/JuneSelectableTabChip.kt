@@ -1,5 +1,6 @@
 package com.denser.june.presentation.components
 
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
@@ -76,7 +77,7 @@ fun <T> JuneSelectableTabChip(
                 Spacer(modifier = Modifier.width(6.dp))
                 Icon(
                     painter = painterResource(R.drawable.check_circle_24px_fill),
-                    contentDescription = "Active",
+                    contentDescription = stringResource(R.string.ui_active),
                     modifier = Modifier.size(16.dp),
                 )
             }

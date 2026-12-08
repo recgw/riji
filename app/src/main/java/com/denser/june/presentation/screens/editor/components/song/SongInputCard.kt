@@ -45,7 +45,7 @@ fun SongInputCard(
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        text = "Song URL",
+                        text = stringResource(R.string.ui_song_url),
                         style = MaterialTheme.typography.labelSmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
@@ -95,7 +95,7 @@ fun SongInputCard(
                             IconButton(onClick = { onLinkChange("") }) {
                                 Icon(
                                     painter = painterResource(R.drawable.close_24px),
-                                    contentDescription = "Clear",
+                                    contentDescription = stringResource(R.string.ui_clear),
                                     modifier = Modifier.size(18.dp),
                                     tint = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
@@ -107,7 +107,7 @@ fun SongInputCard(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.content_paste_go_24px),
-                                    contentDescription = "Paste",
+                                    contentDescription = stringResource(R.string.ui_paste),
                                     tint = if (enabled) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.38f)
                                 )
                             }

@@ -3,8 +3,8 @@ package com.denser.june.core.domain.model.enums
 import com.denser.june.core.R
 
 enum class TagCategory(
-    val label: String,
-    val singularLabel: String,
+    val labelRes: Int,
+    val singularLabelRes: Int,
     val prefix: String?,
     val iconRes: Int,
     val filledIconRes: Int,
@@ -12,8 +12,8 @@ enum class TagCategory(
     val descriptionRes: Int
 ) {
     Spaces(
-        label = "Spaces",
-        singularLabel = "Space",
+        labelRes = R.string.ui_tag_spaces,
+        singularLabelRes = R.string.ui_tag_space,
         prefix = null,
         iconRes = R.drawable.view_cozy_24px,
         filledIconRes = R.drawable.view_cozy_24px_fill,
@@ -21,8 +21,8 @@ enum class TagCategory(
         descriptionRes = R.string.spaces_desc
     ),
     People(
-        label = "People",
-        singularLabel = "Person",
+        labelRes = R.string.ui_tag_people,
+        singularLabelRes = R.string.ui_tag_person,
         prefix = "@",
         iconRes = R.drawable.groups_24px,
         filledIconRes = R.drawable.groups_24px_fill,
@@ -30,8 +30,8 @@ enum class TagCategory(
         descriptionRes = R.string.people_desc
     ),
     Topics(
-        label = "Topics",
-        singularLabel = "Topic",
+        labelRes = R.string.ui_tag_topics,
+        singularLabelRes = R.string.ui_tag_topic,
         prefix = "#",
         iconRes = R.drawable.cards_stack_24px,
         filledIconRes = R.drawable.cards_stack_24px_fill,

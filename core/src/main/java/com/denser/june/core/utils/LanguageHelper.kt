@@ -1,5 +1,6 @@
 package com.denser.june.core.utils
 
+import com.denser.june.core.R
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -100,7 +101,7 @@ object LanguageHelper {
             AppLanguage(code = tag, nativeName = nativeName, englishName = englishName, isRtl = isRtl)
         }.sortedBy { it.displayName }
 
-        return listOf(AppLanguage(code = "", nativeName = "System Default", englishName = "")) + languages
+        return listOf(AppLanguage(code = "", nativeName = context.getString(R.string.ui_system_default), englishName = "")) + languages
     }
 
     fun getCurrentLanguageCode(): String {

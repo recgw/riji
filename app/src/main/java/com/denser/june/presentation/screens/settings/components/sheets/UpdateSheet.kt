@@ -84,7 +84,7 @@ fun UpdateBottomSheet(
                         )
                         Spacer(modifier = Modifier.height(8.dp))
                         Text(
-                            text = "Connecting to release server…",
+                            text = stringResource(R.string.ui_connecting_server),
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )

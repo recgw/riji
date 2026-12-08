@@ -206,7 +206,7 @@ fun LightboxTopBar(
                         containerColor = if (isDarkTheme) MaterialTheme.colorScheme.surfaceContainerLow else MaterialTheme.colorScheme.surfaceContainerHigh,
                     ) {
                         JuneDropdownMenuItem(
-                            text = { Text("Info") },
+                            text = { Text(stringResource(R.string.ui_info)) },
                             onClick = {
                                 showMenu = false
                                 onOpenInfo()
@@ -215,7 +215,7 @@ fun LightboxTopBar(
                         )
                         if (allowCompression) {
                             JuneDropdownMenuItem(
-                                text = { Text("Compress") },
+                                text = { Text(stringResource(R.string.ui_compress)) },
                                 onClick = {
                                     showMenu = false
                                     onStartCompression()

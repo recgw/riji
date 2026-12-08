@@ -151,7 +151,7 @@ fun JournalMediaItem(
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.play_arrow_24px),
-                        contentDescription = "Video",
+                        contentDescription = stringResource(R.string.ui_video),
                         tint = Color.White.copy(alpha = 0.8f),
                         modifier = Modifier
                             .size(32.dp)

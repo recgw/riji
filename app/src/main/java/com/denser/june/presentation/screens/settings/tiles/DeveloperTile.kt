@@ -41,7 +41,7 @@ fun DeveloperTile() {
                 AsyncImage(
                     model = Constants.DEVELOPER_IMAGE,
                     imageLoader = imageLoader,
-                    contentDescription = "Developer Profile Picture",
+                    contentDescription = stringResource(R.string.ui_developer_avatar),
                     placeholder = painterResource(R.drawable.person_24px_fill),
                     error = painterResource(R.drawable.person_24px_fill),
                     fallback = painterResource(R.drawable.person_24px_fill),
@@ -61,7 +61,7 @@ fun DeveloperTile() {
                         color = MaterialTheme.colorScheme.onSurface
                     )
                     Text(
-                        text = "Developer",
+                        text = stringResource(R.string.ui_developer),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )

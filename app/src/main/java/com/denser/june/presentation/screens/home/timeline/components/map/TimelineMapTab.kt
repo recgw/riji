@@ -438,7 +438,7 @@ fun MapNavigationPill(
             ) {
                 Icon(
                     painter = painterResource(R.drawable.chevron_left_24px),
-                    contentDescription = "Previous",
+                    contentDescription = stringResource(R.string.ui_previous),
                     tint = if (totalCount > 1) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f)
                 )
             }
@@ -469,7 +469,7 @@ fun MapNavigationPill(
             ) {
                 Icon(
                     painter = painterResource(R.drawable.chevron_right_24px),
-                    contentDescription = "Next",
+                    contentDescription = stringResource(R.string.ui_next),
                     tint = if (totalCount > 1) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f)
                 )
             }

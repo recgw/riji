@@ -1,5 +1,6 @@
 package com.denser.june.presentation.screens.editor.components.audio
 
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
@@ -83,7 +84,7 @@ fun AudioControlBar(
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.replay_5_24px),
-                        contentDescription = "Rewind 5s",
+                        contentDescription = stringResource(R.string.ui_rewind_5s),
                         modifier = Modifier.size(24.dp)
                     )
                 }
@@ -141,7 +142,7 @@ fun AudioControlBar(
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.forward_10_24px),
-                        contentDescription = "Forward 10s",
+                        contentDescription = stringResource(R.string.ui_forward_10s),
                         modifier = Modifier.size(24.dp)
                     )
                 }

@@ -99,7 +99,7 @@ fun DurationPickerBottomSheet(
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = "Clip Duration",
+                    text = stringResource(R.string.ui_clip_duration),
                     style = MaterialTheme.typography.titleLarge,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.onSurface,

@@ -1,5 +1,6 @@
 package com.denser.june.presentation.components.media
 
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -98,9 +99,9 @@ fun MediaDetailsList(
 
         if (metadata != null) {
             val detailTitle = when (metadata) {
-                is AudioMetadata -> metadata.deviceName ?: "Audio Details"
-                is VideoMetadata -> metadata.deviceName ?: "Video Details"
-                is PhotoMetadata -> metadata.deviceName ?: "Photo Details"
+                is AudioMetadata -> metadata.deviceName ?: stringResource(R.string.ui_audio_details)
+                is VideoMetadata -> metadata.deviceName ?: stringResource(R.string.ui_video_details)
+                is PhotoMetadata -> metadata.deviceName ?: stringResource(R.string.ui_photo_details)
             }
             val detailIcon = when (metadata) {
                 is AudioMetadata -> R.drawable.mic_24px

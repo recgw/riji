@@ -175,7 +175,7 @@ fun RecoverySetupScreen(lockType: LockType = LockType.PIN, forVault: Boolean = f
                             )
                             Icon(
                                 painter = painterResource(R.drawable.keyboard_arrow_down_24px),
-                                contentDescription = "Select question",
+                                contentDescription = stringResource(R.string.ui_select_question),
                                 tint = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                         }

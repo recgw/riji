@@ -217,7 +217,7 @@ fun AudioListPanel(
                                         }
 
                                         JuneDropdownMenuItem(
-                                            text = { Text("Info") },
+                                            text = { Text(stringResource(R.string.ui_info)) },
                                             onClick = {
                                                 showMenu = false
                                                 onAudioInfo(audio)

@@ -114,7 +114,7 @@ fun AboutHeaderTile() {
             )
             Image(
                 painter = painterResource(R.drawable.ic_launcher_foreground),
-                contentDescription = "App Icon",
+                contentDescription = stringResource(R.string.ui_app_icon),
                 modifier = Modifier
                     .fillMaxSize()
                     .scale(1.25f)
@@ -168,17 +168,17 @@ fun AboutHeaderTile() {
             actions = listOf(
                 ConnectedBarAction(
                     iconRes = R.drawable.github,
-                    contentDescription = "GitHub",
+                    contentDescription = stringResource(R.string.ui_github),
                     onClick = { uriHandler.openUri(Constants.GITHUB_URL) }
                 ),
                 ConnectedBarAction(
                     iconRes = R.drawable.play_store,
-                    contentDescription = "Play Store",
+                    contentDescription = stringResource(R.string.ui_play_store),
                     onClick = { uriHandler.openUri(Constants.PLAY_STORE_URL) }
                 ),
                 ConnectedBarAction(
                     iconRes = R.drawable.weblate,
-                    contentDescription = "Translate",
+                    contentDescription = stringResource(R.string.ui_translate),
                     onClick = { showTranslateSheet = true }
                 ),
                 ConnectedBarAction(

@@ -105,7 +105,7 @@ fun JournalTagsDialog(
                     type = JuneAppBarType.CenterAligned,
                     title = {
                         Text(
-                            text = "Manage Tags",
+                            text = stringResource(R.string.ui_manage_tags),
                             style = MaterialTheme.typography.titleMedium,
                             fontWeight = FontWeight.Bold
                         )
@@ -117,7 +117,7 @@ fun JournalTagsDialog(
                         IconButton(onClick = { showInfoDialog = true }) {
                             Icon(
                                 painter = painterResource(R.drawable.info_24px),
-                                contentDescription = "Tag Help",
+                                contentDescription = stringResource(R.string.ui_tag_help),
                                 tint = MaterialTheme.colorScheme.onSurfaceVariant
                             )
                         }
@@ -188,7 +188,7 @@ fun JournalTagsDialog(
                     val spec = TagUiUtils.getCategoryUiSpec(category)
                     val categoryTags = TagUtils.filterTagsByCategory(localTags, category)
                     TagSectionCard(
-                        title = category.label,
+                        title = stringResource(category.labelRes),
                         prefix = category.prefix,
                         iconRes = spec.iconRes,
                         tags = categoryTags,
@@ -279,7 +279,7 @@ fun TagSectionCard(
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.add_2_24px),
-                        contentDescription = "Add $title tag",
+                        contentDescription = stringResource(R.string.ui_add_tag_named, title),
                         modifier = Modifier.size(20.dp)
                     )
                 }
@@ -394,7 +394,7 @@ fun TagInputArea(
                                 onInsertPrefix(category.prefix!!)
                                 focusRequester.requestFocus()
                             },
-                            label = { Text(category.singularLabel) },
+                            label = { Text(stringResource(category.singularLabelRes)) },
                             icon = {
                                 Text(
                                     category.prefix!!,
@@ -491,7 +491,7 @@ fun TagInputArea(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.arrow_upward_24px),
-                                    contentDescription = "Add Tag",
+                                    contentDescription = stringResource(R.string.ui_add_tag),
                                     modifier = Modifier.size(20.dp)
                                 )
                             }

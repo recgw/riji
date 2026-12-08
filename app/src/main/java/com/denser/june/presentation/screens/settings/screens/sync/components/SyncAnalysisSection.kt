@@ -139,7 +139,7 @@ fun SyncAnalysisSection(
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.sync_24px),
-                        contentDescription = "Refresh",
+                        contentDescription = stringResource(R.string.ui_refresh),
                         modifier = Modifier.size(18.dp)
                     )
                 }

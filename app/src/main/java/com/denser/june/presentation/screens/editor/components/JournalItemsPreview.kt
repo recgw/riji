@@ -1,5 +1,6 @@
 package com.denser.june.presentation.screens.editor.components
 
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -333,7 +334,7 @@ fun JournalItemsPreview(
                         contentColor = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 ) {
-                    Text(text = "Show all", style = MaterialTheme.typography.labelMedium)
+                    Text(text = stringResource(R.string.ui_show_all), style = MaterialTheme.typography.labelMedium)
                 }
             }
         }

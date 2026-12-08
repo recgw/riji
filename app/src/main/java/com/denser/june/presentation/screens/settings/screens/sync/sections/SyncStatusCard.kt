@@ -92,7 +92,7 @@ fun SyncStatusCard(
                     when (status) {
                         is SyncStatus.Preparing -> {
                             Text(
-                                text = "Analyzing cloud differences...",
+                                text = stringResource(R.string.ui_sync_analyzing),
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 maxLines = 1,
@@ -164,7 +164,7 @@ fun SyncStatusCard(
 
                         is SyncStatus.Success -> {
                             Text(
-                                text = "All journals are up to date",
+                                text = stringResource(R.string.ui_sync_all_uptodate),
                                 color = MaterialTheme.colorScheme.primary,
                                 style = MaterialTheme.typography.bodySmall,
                                 maxLines = 1,
@@ -190,7 +190,7 @@ fun SyncStatusCard(
                                 horizontalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
                                 Text(
-                                    text = "Error: $userFriendlyMsg",
+                                    text = stringResource(R.string.ui_sync_error, userFriendlyMsg),
                                     color = MaterialTheme.colorScheme.error,
                                     style = MaterialTheme.typography.bodySmall,
                                     maxLines = 1,
@@ -203,7 +203,7 @@ fun SyncStatusCard(
                                 ) {
                                     Icon(
                                         painterResource(R.drawable.content_copy_24px),
-                                        contentDescription = "Copy Error",
+                                        contentDescription = stringResource(R.string.ui_copy_error),
                                         tint = MaterialTheme.colorScheme.error.copy(alpha = 0.8f),
                                         modifier = Modifier.size(16.dp)
                                     )
@@ -213,7 +213,7 @@ fun SyncStatusCard(
 
                         is SyncStatus.Dirty -> {
                             Text(
-                                text = "Unsynced changes detected",
+                                text = stringResource(R.string.ui_sync_unsynced),
                                 color = MaterialTheme.colorScheme.secondary,
                                 style = MaterialTheme.typography.bodySmall,
                                 maxLines = 1,

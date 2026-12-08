@@ -54,6 +54,7 @@ fun PatternLockContent(
     var currentTouchPos by remember { mutableStateOf<Offset?>(null) }
     var localErrorText by remember { mutableStateOf<String?>(null) }
     var isLocalError by remember { mutableStateOf(false) }
+    val patternTooShortMsg = stringResource(R.string.ui_pattern_min_dots, MIN_PATTERN_LENGTH)
 
     val shakeOffset = rememberShakeOffset()
     val haptic = LocalHapticFeedback.current
@@ -193,14 +194,14 @@ fun PatternLockContent(
 
                             if (bottomBar == null) {
                                 if (finalPattern.size < MIN_PATTERN_LENGTH) {
-                                    localErrorText = "Connect at least $MIN_PATTERN_LENGTH dots"
+                                    localErrorText = patternTooShortMsg
                                     isLocalError = true
                                 } else {
                                     onPatternSubmitted(finalPattern)
                                 }
                             } else {
                                 if (finalPattern.size < MIN_PATTERN_LENGTH) {
-                                    localErrorText = "Connect at least $MIN_PATTERN_LENGTH dots"
+                                    localErrorText = patternTooShortMsg
                                     isLocalError = true
                                 }
                             }

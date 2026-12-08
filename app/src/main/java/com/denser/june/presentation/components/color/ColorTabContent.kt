@@ -160,7 +160,7 @@ fun ColorTabContent(
             if (availableMediaSources.isNotEmpty()) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text(
-                        text = "Media",
+                        text = stringResource(R.string.ui_color_media),
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.SemiBold,
                         color = MaterialTheme.colorScheme.onSurface,
@@ -366,7 +366,7 @@ fun ColorTabContent(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        text = "Custom Color",
+                        text = stringResource(R.string.ui_custom_color),
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.SemiBold,
                         color = MaterialTheme.colorScheme.onSurface
@@ -420,7 +420,7 @@ fun ColorTabContent(
                 }
 
                 JuneSliderTile(
-                    label = "Hue",
+                    label = stringResource(R.string.ui_hue),
                     value = localHue,
                     onValueChange = {
                         localHue = it
@@ -434,7 +434,7 @@ fun ColorTabContent(
                 )
 
                 JuneSliderTile(
-                    label = "Saturation",
+                    label = stringResource(R.string.ui_saturation),
                     value = localSaturation,
                     onValueChange = {
                         localSaturation = it
@@ -448,7 +448,7 @@ fun ColorTabContent(
                 )
 
                 JuneSliderTile(
-                    label = "Lightness",
+                    label = stringResource(R.string.ui_lightness),
                     value = localLightness,
                     onValueChange = {
                         localLightness = it

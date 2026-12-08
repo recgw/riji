@@ -1,5 +1,7 @@
 package com.denser.june.presentation.components.lightbox
 
+import androidx.compose.ui.res.stringResource
+import com.denser.june.core.R
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
@@ -41,12 +43,12 @@ fun LightboxCompressionSliderCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "Smaller size",
+                    text = stringResource(R.string.ui_smaller_size),
                     style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Medium),
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
                 Text(
-                    text = "Higher Quality",
+                    text = stringResource(R.string.ui_higher_quality),
                     style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Medium),
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

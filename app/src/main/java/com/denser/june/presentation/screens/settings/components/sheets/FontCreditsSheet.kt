@@ -91,7 +91,7 @@ fun FontCreditsBottomSheet(
                             trailingContent = {
                                 Icon(
                                     painter = painterResource(R.drawable.open_in_new_24px),
-                                    contentDescription = "Open Link",
+                                    contentDescription = stringResource(R.string.ui_open_link),
                                     tint = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.size(20.dp)
                                 )

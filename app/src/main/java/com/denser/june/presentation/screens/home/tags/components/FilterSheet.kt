@@ -186,7 +186,7 @@ private fun FilterCategorySection(
             )
             Spacer(Modifier.width(8.dp))
             Text(
-                text = category.label,
+                text = stringResource(category.labelRes),
                 style = MaterialTheme.typography.labelLarge,
                 color = spec.color
             )

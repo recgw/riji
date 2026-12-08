@@ -115,7 +115,7 @@ fun JournalSongItem(
                         ) {
                             if (onEditJournal != null) {
                                 JuneDropdownMenuItem(
-                                    text = { Text("Edit Details") },
+                                    text = { Text(stringResource(R.string.ui_edit_details)) },
                                     onClick = {
                                         showMenu = false
                                         onEditJournal()
@@ -127,7 +127,7 @@ fun JournalSongItem(
                             }
                             if (onOpenLibrary != null) {
                                 JuneDropdownMenuItem(
-                                    text = { Text("Open Library") },
+                                    text = { Text(stringResource(R.string.ui_open_library)) },
                                     onClick = {
                                         showMenu = false
                                         onOpenLibrary()
@@ -139,7 +139,7 @@ fun JournalSongItem(
                             }
                             if (onTrim != null && hasLocalAudio) {
                                 JuneDropdownMenuItem(
-                                    text = { Text("Trim Clip") },
+                                    text = { Text(stringResource(R.string.ui_trim_clip)) },
                                     onClick = {
                                         showMenu = false
                                         onTrim()
@@ -151,7 +151,7 @@ fun JournalSongItem(
                             }
                             if (onAddToLibrary != null && !isInLibrary) {
                                 JuneDropdownMenuItem(
-                                    text = { Text("Add to Library") },
+                                    text = { Text(stringResource(R.string.ui_add_to_library)) },
                                     onClick = {
                                         showMenu = false
                                         onAddToLibrary()
@@ -215,7 +215,7 @@ fun SongCardPlaceholder(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "No song attached",
+                        text = stringResource(R.string.ui_no_song_attached),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.5f)
                     )

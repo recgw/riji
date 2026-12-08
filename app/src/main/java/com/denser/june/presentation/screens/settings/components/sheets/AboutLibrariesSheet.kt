@@ -112,7 +112,7 @@ fun AboutLibrariesBottomSheet(
                                 ) {
                                     Icon(
                                         painter = painterResource(R.drawable.open_in_new_24px),
-                                        contentDescription = "Open Website",
+                                        contentDescription = stringResource(R.string.ui_open_website),
                                         tint = MaterialTheme.colorScheme.primary
                                     )
                                 }

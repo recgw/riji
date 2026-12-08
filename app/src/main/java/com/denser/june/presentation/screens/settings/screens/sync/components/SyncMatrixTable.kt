@@ -125,7 +125,7 @@ fun SyncTableHeader(
         ) {
             Icon(
                 painter = painterResource(R.drawable.cloud_upload_24px),
-                contentDescription = "Uploads",
+                contentDescription = stringResource(R.string.ui_uploads),
                 modifier = Modifier.size(16.dp),
                 tint = MaterialTheme.colorScheme.primary
             )
@@ -137,7 +137,7 @@ fun SyncTableHeader(
         ) {
             Icon(
                 painter = painterResource(R.drawable.cloud_download_24px),
-                contentDescription = "Downloads",
+                contentDescription = stringResource(R.string.ui_downloads),
                 modifier = Modifier.size(16.dp),
                 tint = MaterialTheme.colorScheme.tertiary
             )
@@ -149,7 +149,7 @@ fun SyncTableHeader(
         ) {
             Icon(
                 painter = painterResource(R.drawable.delete_24px),
-                contentDescription = "Deletions",
+                contentDescription = stringResource(R.string.ui_deletions),
                 modifier = Modifier.size(16.dp),
                 tint = MaterialTheme.colorScheme.error.copy(alpha = 0.8f)
             )

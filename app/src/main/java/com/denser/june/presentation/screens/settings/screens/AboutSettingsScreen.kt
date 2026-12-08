@@ -64,7 +64,7 @@ fun AboutSettingsScreen() {
             JuneTopAppBar(
                 type = JuneAppBarType.Small,
                 scrollBehavior = scrollBehavior,
-                title = { Text(text = "About") },
+                title = { Text(text = stringResource(R.string.ui_about)) },
                 navigationIcon = {
                     JuneBackButton(onClick = { navigator.navigateBack() })
                 },

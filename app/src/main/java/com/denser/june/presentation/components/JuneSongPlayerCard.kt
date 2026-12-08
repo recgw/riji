@@ -1,5 +1,6 @@
 package com.denser.june.presentation.components
 
+import androidx.compose.ui.res.stringResource
 import android.content.Intent
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.background
@@ -149,7 +150,7 @@ fun JuneSongPlayerCard(
                         RestrictedAsyncImage(
                             imageUrl = details.thumbnailUrl,
                             localPath = details.localThumbnailPath,
-                            contentDescription = "Album Art",
+                            contentDescription = stringResource(R.string.ui_album_art),
                             iconSize = 32.dp,
                             iconTint = themeColors.onSurfaceVariant.copy(alpha = 0.5f),
                             modifier = Modifier.fillMaxSize()
@@ -193,7 +194,7 @@ fun JuneSongPlayerCard(
                             )
                             Icon(
                                 painter = painterResource(R.drawable.folder_open_24px),
-                                contentDescription = "Local Audio",
+                                contentDescription = stringResource(R.string.ui_local_audio),
                                 modifier = Modifier.size(iconSize * 0.55f),
                                 tint = themeColors.onPrimaryContainer
                             )
@@ -229,7 +230,7 @@ fun JuneSongPlayerCard(
                             )
                             Icon(
                                 painter = painterResource(getPlatformIcon(activeProvider)),
-                                contentDescription = "Open $activeProvider",
+                                contentDescription = stringResource(R.string.ui_open_provider, activeProvider),
                                 modifier = Modifier.size(iconSize),
                                 tint = themeColors.primaryContainer
                             )
@@ -301,7 +302,7 @@ fun JuneSongPlayerCard(
                     ) {
                         Icon(
                             painter = painterResource(R.drawable.repeat_24px),
-                            contentDescription = "Toggle Repeat",
+                            contentDescription = stringResource(R.string.ui_toggle_repeat),
                             tint = if (isRepeatEnabled) themeColors.onPrimaryContainer else themeColors.onSurface,
                             modifier = Modifier.size(heightVal * 0.08f)
                         )

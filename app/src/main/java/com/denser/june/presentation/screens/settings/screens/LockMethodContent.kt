@@ -353,7 +353,7 @@ fun LockMethodContent(
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 Icon(
                                     painter = painterResource(R.drawable.warning_24px),
-                                    contentDescription = "Warning",
+                                    contentDescription = stringResource(R.string.ui_warning),
                                     modifier = Modifier.size(18.dp)
                                 )
                                 Spacer(modifier = Modifier.width(12.dp))

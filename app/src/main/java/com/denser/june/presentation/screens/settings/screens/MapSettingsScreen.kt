@@ -468,7 +468,7 @@ fun MapSettingsScreen() {
                                     ) {
                                         Icon(
                                             painter = painterResource(R.drawable.chevron_left_24px),
-                                            contentDescription = "Previous Location",
+                                            contentDescription = stringResource(R.string.ui_previous_location),
                                             tint = if (!isMapLoading) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f),
                                             modifier = Modifier.size(16.dp)
                                         )
@@ -509,7 +509,7 @@ fun MapSettingsScreen() {
                                     ) {
                                         Icon(
                                             painter = painterResource(R.drawable.chevron_right_24px),
-                                            contentDescription = "Next Location",
+                                            contentDescription = stringResource(R.string.ui_next_location),
                                             tint = if (!isMapLoading) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f),
                                             modifier = Modifier.size(16.dp)
                                         )
@@ -770,7 +770,7 @@ fun InlineKeyTestSection(
                 if (isValid) {
                     Icon(
                         painter = painterResource(R.drawable.check_24px),
-                        contentDescription = "Valid",
+                        contentDescription = stringResource(R.string.ui_valid),
                         tint = MaterialTheme.colorScheme.primary,
                         modifier = Modifier.size(18.dp)
                     )
@@ -784,7 +784,7 @@ fun InlineKeyTestSection(
                 } else {
                     Icon(
                         painter = painterResource(R.drawable.warning_24px),
-                        contentDescription = "Invalid",
+                        contentDescription = stringResource(R.string.ui_invalid),
                         tint = MaterialTheme.colorScheme.error,
                         modifier = Modifier.size(18.dp)
                     )

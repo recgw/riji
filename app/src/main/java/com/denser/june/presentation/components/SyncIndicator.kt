@@ -1,5 +1,6 @@
 package com.denser.june.presentation.components
 
+import androidx.compose.ui.res.stringResource
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -36,7 +37,7 @@ fun SyncIndicator(
         iconRes = iconRes,
         modifier = modifier,
         iconTint = iconTint,
-        contentDescription = "Sync Status: $status",
+        contentDescription = stringResource(R.string.ui_sync_status, status),
         isRunning = isRunning,
         progress = progress,
         size = size,

@@ -36,7 +36,7 @@ fun AppIconDisplay(
         )
         Image(
             painter = painterResource(R.drawable.ic_launcher_foreground),
-            contentDescription = "App Icon",
+            contentDescription = stringResource(R.string.ui_app_icon),
             modifier = Modifier
                 .fillMaxSize()
                 .scale(1.25f),

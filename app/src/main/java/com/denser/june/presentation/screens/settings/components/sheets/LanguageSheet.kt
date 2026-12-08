@@ -94,7 +94,7 @@ fun LanguageBottomSheet(
                             {
                                 Icon(
                                     painter = painterResource(R.drawable.check_24px),
-                                    contentDescription = "Selected",
+                                    contentDescription = stringResource(R.string.ui_selected),
                                     tint = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.size(20.dp)
                                 )
@@ -137,7 +137,7 @@ fun LanguageBottomSheet(
                             {
                                 Icon(
                                     painter = painterResource(R.drawable.check_24px),
-                                    contentDescription = "Selected",
+                                    contentDescription = stringResource(R.string.ui_selected),
                                     tint = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.size(20.dp)
                                 )

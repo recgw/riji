@@ -230,7 +230,7 @@ fun JuneDateTimePicker(
                         ) {
                             Icon(
                                 painter = painterResource(R.drawable.today_24px),
-                                contentDescription = "Jump to Today",
+                                contentDescription = stringResource(R.string.ui_jump_to_today),
                                 modifier = Modifier.size(16.dp)
                             )
                             Spacer(modifier = Modifier.width(8.dp))
@@ -253,7 +253,7 @@ fun JuneDateTimePicker(
                         ) {
                             Icon(
                                 painter = painterResource(R.drawable.schedule_24px),
-                                contentDescription = "Jump to Now",
+                                contentDescription = stringResource(R.string.ui_jump_to_now),
                                 modifier = Modifier.size(16.dp)
                             )
                             Spacer(modifier = Modifier.width(8.dp))

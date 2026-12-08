@@ -183,7 +183,7 @@ fun AudioPlayerCanvas(
                             onDismissRequest = { showMenu = false }
                         ) {
                             JuneDropdownMenuItem(
-                                text = { Text("Info") },
+                                text = { Text(stringResource(R.string.ui_info)) },
                                 onClick = {
                                     showMenu = false
                                     onAudioInfo(activeAudio)

@@ -106,7 +106,7 @@ fun FontSelectionScreen(
                             if (isProSelection && !isPlus) {
                                 Icon(
                                     painter = painterResource(UiUtils.PLUS_ICON_RES),
-                                    contentDescription = "Plus",
+                                    contentDescription = stringResource(R.string.ui_plus),
                                     modifier = Modifier
                                         .size(20.dp)
                                         .padding(end = 4.dp)

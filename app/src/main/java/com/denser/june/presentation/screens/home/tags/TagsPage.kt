@@ -102,13 +102,13 @@ fun TagsPage() {
                         icon = {
                             Icon(
                                 painter = painterResource(if (isSelected) spec.filledIconRes else spec.iconRes),
-                                contentDescription = category.label,
+                                contentDescription = stringResource(category.labelRes),
                                 modifier = Modifier.size(22.dp)
                             )
                         },
                         text = {
                             Text(
-                                text = category.label,
+                                text = stringResource(category.labelRes),
                                 fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal
                             )
                         },
@@ -155,7 +155,7 @@ fun TagsPage() {
                                         ) {
                                             Icon(
                                                 painter = painterResource(R.drawable.more_vert_24px),
-                                                contentDescription = "Options",
+                                                contentDescription = stringResource(R.string.ui_options),
                                                 modifier = Modifier.size(18.dp)
                                             )
                                         }
@@ -288,8 +288,8 @@ fun TagsPage() {
                 JunePlaceholderPage(
                     modifier = Modifier.weight(1f),
                     icon = currentCategorySpec.iconRes,
-                    title = stringResource(R.string.no_tag_category_yet, selectedCategory.label.lowercase()),
-                    subtitle = stringResource(R.string.tag_category_empty_desc, selectedCategory.singularLabel.lowercase())
+                    title = stringResource(R.string.no_tag_category_yet, stringResource(selectedCategory.labelRes).lowercase()),
+                    subtitle = stringResource(R.string.tag_category_empty_desc, stringResource(selectedCategory.singularLabelRes).lowercase())
                 )
             }
         }

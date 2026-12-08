@@ -110,7 +110,7 @@ fun RenameTagSheet(
                     WarningType.Switch -> {
                         WarningCard(
                             iconRes = R.drawable.swap_horiz_24px,
-                            text = stringResource(R.string.move_to_tab_warning, targetCategory.label),
+                            text = stringResource(R.string.move_to_tab_warning, stringResource(targetCategory.labelRes)),
                             containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.4f),
                             contentColor = MaterialTheme.colorScheme.onPrimaryContainer
                         )
@@ -118,7 +118,7 @@ fun RenameTagSheet(
                     WarningType.Merge -> {
                         WarningCard(
                             iconRes = R.drawable.merge_type_24px,
-                            text = stringResource(R.string.tag_merge_warning, targetCategory.label),
+                            text = stringResource(R.string.tag_merge_warning, stringResource(targetCategory.labelRes)),
                             containerColor = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.5f),
                             contentColor = MaterialTheme.colorScheme.onSecondaryContainer
                         )

@@ -1,4 +1,5 @@
 package com.denser.june.presentation.screens.settings.screens
+import androidx.compose.ui.res.stringResource
 import com.denser.june.presentation.components.JuneBackButton
 
 import androidx.compose.foundation.layout.*
@@ -33,7 +34,7 @@ fun EditorSettingsScreen() {
             JuneTopAppBar(
                 type = JuneAppBarType.Large,
                 scrollBehavior = scrollBehavior,
-                title = { Text(text = "Editor") },
+                title = { Text(text = stringResource(R.string.ui_editor)) },
                 navigationIcon = {
                     JuneBackButton(onClick = { navigator.navigateBack() })
                 }

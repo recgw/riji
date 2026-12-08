@@ -57,7 +57,7 @@ fun TagInfoDialog(onDismiss: () -> Unit) {
                         TagInfoRow(
                             iconRes = spec.iconRes,
                             prefix = category.prefix,
-                            title = category.label,
+                            title = stringResource(category.labelRes),
                             description = stringResource(spec.descriptionRes),
                             color = spec.color,
                             containerColor = spec.containerColor

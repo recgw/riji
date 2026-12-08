@@ -1,5 +1,6 @@
 package com.denser.june.presentation.screens.editor.components.audio
 
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -145,13 +146,13 @@ fun AudioStudioCanvas(
                                 }
                                 Spacer(modifier = Modifier.height(16.dp))
                                 Text(
-                                    text = "Microphone access required",
+                                    text = stringResource(R.string.ui_mic_required),
                                     style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Medium),
                                     color = MaterialTheme.colorScheme.onSurface
                                 )
                                 Spacer(modifier = Modifier.height(6.dp))
                                 Text(
-                                    text = "Allow June to access your microphone to record audio",
+                                    text = stringResource(R.string.ui_mic_rationale),
                                     style = MaterialTheme.typography.bodySmall,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.75f),
                                     textAlign = TextAlign.Center,
@@ -162,7 +163,7 @@ fun AudioStudioCanvas(
                                     onClick = onOpenSettings,
                                     shape = CircleShape
                                 ) {
-                                    Text("Open Settings")
+                                    Text(stringResource(R.string.ui_open_settings))
                                 }
                             }
                         }
@@ -187,7 +188,7 @@ fun AudioStudioCanvas(
                                 )
                                 Spacer(modifier = Modifier.height(16.dp))
                                 Text(
-                                    text = "Tap record to start",
+                                    text = stringResource(R.string.ui_tap_record_to_start),
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f)
                                 )

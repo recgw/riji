@@ -50,8 +50,8 @@ fun ActiveJournalSongBar(
         JuneActionSheet(
             onDismiss = { showRemoveConfirm = false },
             onConfirm = onRemove,
-            title = "Remove from journal?",
-            description = "This will detach the song from this journal entry. The library copy stays unchanged.",
+            title = stringResource(R.string.ui_remove_from_journal_title),
+            description = stringResource(R.string.ui_remove_song_desc),
             confirmButtonText = stringResource(R.string.action_remove),
             icon = R.drawable.delete_24px,
             isDestructive = true
@@ -64,26 +64,30 @@ fun ActiveJournalSongBar(
     val durationStr = durationMs?.toSongDurationString()
 
     val editLabel = stringResource(R.string.action_edit)
+    val removeCd = stringResource(R.string.ui_remove_from_journal)
+    val editCd = stringResource(R.string.ui_edit_details)
+    val trimCd = stringResource(R.string.ui_trim_clip)
+    val trimLabel = stringResource(R.string.ui_trim)
 
-    val connectedActions = remember(onEdit, onTrim, editLabel) {
+    val connectedActions = remember(onEdit, onTrim, editLabel, removeCd, editCd, trimCd, trimLabel) {
         listOf(
             ConnectedBarAction(
                 iconRes = R.drawable.delete_24px,
                 label = null,
-                contentDescription = "Remove from journal",
+                contentDescription = removeCd,
                 onClick = { showRemoveConfirm = true },
                 isDestructive = true
             ),
             ConnectedBarAction(
                 iconRes = R.drawable.edit_24px,
                 label = editLabel,
-                contentDescription = "Edit Details",
+                contentDescription = editCd,
                 onClick = onEdit
             ),
             ConnectedBarAction(
                 iconRes = R.drawable.more_time_24px,
-                label = "Trim",
-                contentDescription = "Trim Clip",
+                label = trimLabel,
+                contentDescription = trimCd,
                 onClick = onTrim
             )
         )

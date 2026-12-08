@@ -1,5 +1,7 @@
 package com.denser.june.presentation.components.sheets
 
+import androidx.compose.ui.res.stringResource
+import com.denser.june.core.R
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -50,7 +52,7 @@ fun AudioInfoSheet(
     ) {
         Spacer(modifier = Modifier.height(20.dp))
         Text(
-            text = "Details",
+            text = stringResource(R.string.ui_details),
             style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
             color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.padding(horizontal = 16.dp)

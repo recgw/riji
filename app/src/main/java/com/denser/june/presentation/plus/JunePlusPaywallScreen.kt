@@ -1,5 +1,6 @@
 package com.denser.june.presentation.plus
 
+import androidx.compose.ui.res.stringResource
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
@@ -58,7 +59,7 @@ val junePlusSections: List<PlusSection>
     @Composable
     get() = listOf(
         PlusSection(
-            title = "Unlock all Features",
+            title = stringResource(R.string.ui_plus_unlock_all),
             description = "Keep your most personal journals tucked away in a private vault, and secure your app with pattern gesture or password locks.",
             iconRes = R.drawable.lock_24px_fill,
             shape = MaterialShapes.Ghostish.toShape(),
@@ -66,7 +67,7 @@ val junePlusSections: List<PlusSection>
             contentColor = MaterialTheme.colorScheme.onPrimaryContainer
         ),
         PlusSection(
-            title = "More customization options",
+            title = stringResource(R.string.ui_plus_more_custom),
             description = "Make journaling personal with live variable font controls, handpicked typefaces, per-entry custom color palettes, and styled map accents.",
             iconRes = R.drawable.palette_24px_fill,
             shape = MaterialShapes.Sunny.toShape(),
@@ -74,7 +75,7 @@ val junePlusSections: List<PlusSection>
             contentColor = MaterialTheme.colorScheme.onSecondaryContainer
         ),
         PlusSection(
-            title = "Support Development",
+            title = stringResource(R.string.ui_plus_support_dev),
             description = "Born out of love and handcrafted by a solo indie developer. Your one-time purchase directly funds continuous improvements and future updates.",
             iconRes = R.drawable.favorite_24px_fill,
             shape = MaterialShapes.Flower.toShape(),
@@ -167,7 +168,7 @@ private fun JunePlusPaywallContent(
 
                     if (BuildConfig.FLAVOR == "foss") {
                         Text(
-                            text = "All features are unlocked in FOSS",
+                            text = stringResource(R.string.ui_plus_foss_unlocked),
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f),
                             textAlign = TextAlign.Center
@@ -187,7 +188,7 @@ private fun JunePlusPaywallContent(
                             )
                             Spacer(modifier = Modifier.width(10.dp))
                             Text(
-                                text = "Buy Me a Coffee",
+                                text = stringResource(R.string.ui_plus_buy_coffee),
                                 style = MaterialTheme.typography.titleMedium,
                                 fontWeight = FontWeight.SemiBold
                             )
@@ -206,7 +207,7 @@ private fun JunePlusPaywallContent(
                                 horizontalArrangement = Arrangement.Center
                             ) {
                                 Text(
-                                    text = "June Plus is Active",
+                                    text = stringResource(R.string.ui_plus_active),
                                     style = MaterialTheme.typography.titleMedium,
                                     fontWeight = FontWeight.SemiBold,
                                     color = MaterialTheme.colorScheme.onPrimaryContainer
@@ -227,7 +228,7 @@ private fun JunePlusPaywallContent(
                         }
 
                         Text(
-                            text = "Pay once, own forever",
+                            text = stringResource(R.string.ui_plus_pay_once),
                             style = MaterialTheme.typography.labelMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f),
                             textAlign = TextAlign.Center
@@ -302,7 +303,7 @@ private fun JunePlusPaywallContent(
                                 Spacer(modifier = Modifier.width(6.dp))
                             }
                             Text(
-                                text = "Restore Purchases",
+                                text = stringResource(R.string.ui_plus_restore),
                                 style = MaterialTheme.typography.labelLarge
                             )
                         }
@@ -503,7 +504,7 @@ private fun HeroTopSection() {
             )
             Spacer(modifier = Modifier.height(14.dp))
             Text(
-                text = "June Plus",
+                text = stringResource(R.string.ui_plus_name),
                 style = MaterialTheme.typography.headlineMedium.copy(
                     fontWeight = FontWeight.ExtraBold,
                     fontFeatureSettings = "'GRAD' 150",

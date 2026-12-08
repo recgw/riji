@@ -84,13 +84,13 @@ private fun rememberHomeFabConfig(
         currentTab == HomeTab.Tags && activeTag != null -> {
             val cleanTag = TagUtils.getCleanTagName(activeTag)
             when (activeTagCategory) {
-                TagCategory.Spaces -> "New entry in $cleanTag"
-                TagCategory.People -> "New entry with @$cleanTag"
-                TagCategory.Topics -> "New entry with #$cleanTag"
+                TagCategory.Spaces -> stringResource(R.string.ui_new_entry_in, cleanTag)
+                TagCategory.People -> stringResource(R.string.ui_new_entry_in, "@$cleanTag")
+                TagCategory.Topics -> stringResource(R.string.ui_new_entry_in, "#$cleanTag")
                 null -> stringResource(R.string.new_journal)
             }
         }
-        currentTab == HomeTab.Tags -> "New entry in ${selectedCategory.label}"
+        currentTab == HomeTab.Tags -> stringResource(R.string.ui_new_entry_in, stringResource(selectedCategory.labelRes))
         else -> stringResource(R.string.new_journal)
     }
 

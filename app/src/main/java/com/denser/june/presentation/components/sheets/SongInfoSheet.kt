@@ -1,5 +1,6 @@
 package com.denser.june.presentation.components.sheets
 
+import androidx.compose.ui.res.stringResource
 import android.content.Intent
 import android.widget.Toast
 import androidx.compose.foundation.layout.*
@@ -94,7 +95,7 @@ fun SongInfoSheet(
     ) {
         Spacer(modifier = Modifier.height(20.dp))
         Text(
-            text = "Details",
+            text = stringResource(R.string.ui_details),
             style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
             color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.padding(horizontal = 16.dp)
@@ -235,7 +236,7 @@ fun SongInfoSheet(
         if (availableLinks.isNotEmpty()) {
             Spacer(modifier = Modifier.height(20.dp))
             Text(
-                text = "Listen",
+                text = stringResource(R.string.ui_listen),
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
                 color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.padding(horizontal = 16.dp)
@@ -290,7 +291,7 @@ fun SongInfoSheet(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.content_copy_24px),
-                                    contentDescription = "Copy Link",
+                                    contentDescription = stringResource(R.string.ui_copy_link),
                                     modifier = Modifier.size(18.dp),
                                     tint = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
@@ -301,7 +302,7 @@ fun SongInfoSheet(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.open_in_new_24px),
-                                    contentDescription = "Open Link",
+                                    contentDescription = stringResource(R.string.ui_open_link),
                                     modifier = Modifier.size(18.dp),
                                     tint = MaterialTheme.colorScheme.primary
                                 )

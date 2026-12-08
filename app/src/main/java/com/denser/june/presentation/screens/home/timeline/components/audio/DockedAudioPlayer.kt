@@ -112,7 +112,7 @@ fun DockedAudioPlayer(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.replay_5_24px),
-                                    contentDescription = "Rewind 5s",
+                                    contentDescription = stringResource(R.string.ui_rewind_5s),
                                     modifier = Modifier.size(22.dp)
                                 )
                             }
@@ -166,7 +166,7 @@ fun DockedAudioPlayer(
                             ) {
                                 Icon(
                                     painter = painterResource(R.drawable.forward_10_24px),
-                                    contentDescription = "Forward 10s",
+                                    contentDescription = stringResource(R.string.ui_forward_10s),
                                     modifier = Modifier.size(22.dp)
                                 )
                             }

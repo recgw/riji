@@ -132,7 +132,7 @@ fun EditSongView(
                     ) {
                         Icon(
                             painter = painterResource(R.drawable.more_vert_24px),
-                            contentDescription = "Artwork Options",
+                            contentDescription = stringResource(R.string.ui_artwork_options),
                             modifier = Modifier.size(18.dp)
                         )
                     }
@@ -145,7 +145,7 @@ fun EditSongView(
                         offset = DpOffset(x = 0.dp, y = 4.dp)
                     ) {
                         JuneDropdownMenuItem(
-                            text = { Text("Change") },
+                            text = { Text(stringResource(R.string.ui_change)) },
                             onClick = {
                                 showArtMenu = false
                                 if (enabled) {
@@ -203,7 +203,7 @@ fun EditSongView(
                 ) {
                     Icon(
                         painter = painterResource(R.drawable.add_photo_alternate_24px),
-                        contentDescription = "Add Artwork",
+                        contentDescription = stringResource(R.string.ui_add_artwork),
                         modifier = Modifier.size(18.dp)
                     )
                 }
@@ -215,36 +215,36 @@ fun EditSongView(
         JuneTextField(
             value = title,
             onValueChange = onTitleChange,
-            label = "Title",
+            label = stringResource(R.string.ui_form_title),
             leadingIcon = R.drawable.music_note_24px,
-            placeholder = "Song title",
+            placeholder = stringResource(R.string.ui_ph_song_title),
             enabled = enabled
         )
 
         JuneTextField(
             value = artist,
             onValueChange = onArtistChange,
-            label = "Artist",
+            label = stringResource(R.string.ui_form_artist),
             leadingIcon = R.drawable.artist_24px,
-            placeholder = "Artist name",
+            placeholder = stringResource(R.string.ui_ph_artist_name),
             enabled = enabled
         )
 
         JuneTextField(
             value = album,
             onValueChange = onAlbumChange,
-            label = "Album",
+            label = stringResource(R.string.ui_form_album),
             leadingIcon = R.drawable.album_24px,
-            placeholder = "Album name",
+            placeholder = stringResource(R.string.ui_ph_album_name),
             enabled = enabled
         )
 
         JuneTextField(
             value = genre,
             onValueChange = onGenreChange,
-            label = "Genre",
+            label = stringResource(R.string.ui_form_genre),
             leadingIcon = R.drawable.category_24px,
-            placeholder = "Genre",
+            placeholder = stringResource(R.string.ui_form_genre),
             enabled = enabled
         )
 

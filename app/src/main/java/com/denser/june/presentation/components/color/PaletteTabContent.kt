@@ -1,5 +1,6 @@
 package com.denser.june.presentation.components.color
 
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -185,7 +186,7 @@ fun PaletteTabContent(
         }
 
         NormalPalettesSection(
-            title = "Palettes",
+            title = stringResource(R.string.ui_palettes),
             seedColor = effectiveSeedColor,
             isDark = isDark,
             isAmoled = isAmoled,

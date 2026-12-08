@@ -1,5 +1,6 @@
 package com.denser.june.presentation.screens.editor.components.song
 
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -48,7 +49,7 @@ fun UnimportedSongsHeader(
         horizontalArrangement = Arrangement.SpaceBetween
     ) {
         Text(
-            text = "From Your Journals",
+            text = stringResource(R.string.ui_from_your_journals),
             style = MaterialTheme.typography.titleSmall,
             fontWeight = FontWeight.SemiBold,
             color = MaterialTheme.colorScheme.primary
@@ -77,7 +78,7 @@ fun UnimportedSongsHeader(
                 Spacer(modifier = Modifier.width(6.dp))
             }
             Text(
-                text = "Add all",
+                text = stringResource(R.string.ui_add_all),
                 style = MaterialTheme.typography.labelMedium,
                 fontWeight = FontWeight.SemiBold
             )
@@ -156,7 +157,7 @@ fun UnimportedSongRow(
                 } else {
                     Icon(
                         painter = painterResource(R.drawable.music_note_add_24px),
-                        contentDescription = "Add to Library",
+                        contentDescription = stringResource(R.string.ui_add_to_library),
                         modifier = Modifier.size(18.dp)
                     )
                 }

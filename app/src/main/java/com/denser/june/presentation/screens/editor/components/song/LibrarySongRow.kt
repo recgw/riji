@@ -46,7 +46,7 @@ fun LibrarySongRow(
         JuneActionSheet(
             onDismiss = { showDeleteConfirm = false },
             onConfirm = onRemove,
-            title = "Remove Song?",
+            title = stringResource(R.string.ui_remove_song_title),
             description = "Are you sure you want to remove \"${song.title}\" from your library?",
             confirmButtonText = stringResource(R.string.action_remove),
             icon = R.drawable.delete_24px,
@@ -166,7 +166,7 @@ fun LibrarySongRow(
                 IconButton(onClick = { showMenu = true }) {
                     Icon(
                         painter = painterResource(R.drawable.more_vert_24px),
-                        contentDescription = "Options",
+                        contentDescription = stringResource(R.string.ui_options),
                         tint = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
@@ -179,7 +179,7 @@ fun LibrarySongRow(
                     offset = DpOffset(x = 0.dp, y = 4.dp)
                 ) {
                     JuneDropdownMenuItem(
-                        text = { Text("Trim Clip") },
+                        text = { Text(stringResource(R.string.ui_trim_clip)) },
                         onClick = {
                             showMenu = false
                             onClick()
@@ -193,7 +193,7 @@ fun LibrarySongRow(
                     )
 
                     JuneDropdownMenuItem(
-                        text = { Text("Edit Details") },
+                        text = { Text(stringResource(R.string.ui_edit_details)) },
                         onClick = {
                             showMenu = false
                             onEdit()
@@ -209,7 +209,7 @@ fun LibrarySongRow(
                     JuneDropdownMenuItem(
                         text = {
                             Text(
-                                text = "Remove from Library",
+                                text = stringResource(R.string.ui_remove_from_library),
                                 color = MaterialTheme.colorScheme.error
                             )
                         },
