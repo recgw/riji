@@ -114,7 +114,7 @@ fun AudioControlBar(
                         painter = painterResource(
                             if (playerState.isPlaying) R.drawable.pause_24px else R.drawable.play_arrow_24px
                         ),
-                        contentDescription = if (playerState.isPlaying) "Pause" else "Play",
+                        contentDescription = if (playerState.isPlaying) stringResource(R.string.ui_pause) else stringResource(R.string.ui_play),
                         modifier = Modifier.size(26.dp)
                     )
                 }

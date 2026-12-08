@@ -1,7 +1,8 @@
 package com.denser.june.presentation.screens.editor.components.song
 
+import com.denser.june.core.R
+import androidx.compose.ui.res.stringResource
 import com.denser.june.presentation.screens.editor.components.dialogs.DurationPickerBottomSheet
-
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.spring
@@ -22,7 +23,6 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.denser.june.core.R
 
 @Composable
 fun ControlsRow(
@@ -201,7 +201,7 @@ fun ControlsRow(
                 painter = painterResource(
                     if (isPlaying) R.drawable.pause_24px else R.drawable.play_arrow_24px
                 ),
-                contentDescription = if (isPlaying) "Pause" else "Play",
+                contentDescription = if (isPlaying) stringResource(R.string.ui_pause) else stringResource(R.string.ui_play),
                 modifier = Modifier.size(24.dp)
             )
         }

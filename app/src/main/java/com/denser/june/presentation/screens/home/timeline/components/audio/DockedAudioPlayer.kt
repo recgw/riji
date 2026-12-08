@@ -140,7 +140,7 @@ fun DockedAudioPlayer(
                                     painter = painterResource(
                                         if (isPlaying) R.drawable.pause_24px else R.drawable.play_arrow_24px
                                     ),
-                                    contentDescription = if (isPlaying) "Pause" else "Play",
+                                    contentDescription = if (isPlaying) stringResource(R.string.ui_pause) else stringResource(R.string.ui_play),
                                     modifier = Modifier.size(24.dp)
                                 )
                             }

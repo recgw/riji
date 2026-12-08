@@ -269,7 +269,7 @@ private fun PlayPauseOverlay(isPlaying: Boolean, onClick: () -> Unit) {
         ) {
             Icon(
                 painter = painterResource(if (isPlaying) R.drawable.pause_24px else R.drawable.play_arrow_24px),
-                contentDescription = if (isPlaying) "Pause" else "Play",
+                contentDescription = if (isPlaying) stringResource(R.string.ui_pause) else stringResource(R.string.ui_play),
                 tint = Color.White
             )
         }

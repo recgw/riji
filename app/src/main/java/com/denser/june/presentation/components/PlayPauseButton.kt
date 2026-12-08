@@ -1,5 +1,7 @@
 package com.denser.june.presentation.components
 
+import com.denser.june.core.R
+import androidx.compose.ui.res.stringResource
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -12,7 +14,6 @@ import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
-import com.denser.june.core.R
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
@@ -67,7 +68,7 @@ fun PlayPauseButton(
                 painter = painterResource(
                     if (isPlaying) R.drawable.pause_24px else R.drawable.play_arrow_24px
                 ),
-                contentDescription = if (isPlaying) "Pause" else "Play",
+                contentDescription = if (isPlaying) stringResource(R.string.ui_pause) else stringResource(R.string.ui_play),
                 modifier = Modifier.size(32.dp)
             )
         }
@@ -110,7 +111,7 @@ fun SmallPlayPauseButton(
                 painter = painterResource(
                     if (isPlaying) R.drawable.pause_24px else R.drawable.play_arrow_24px
                 ),
-                contentDescription = if (isPlaying) "Pause" else "Play",
+                contentDescription = if (isPlaying) stringResource(R.string.ui_pause) else stringResource(R.string.ui_play),
                 modifier = Modifier.size(24.dp)
             )
         }

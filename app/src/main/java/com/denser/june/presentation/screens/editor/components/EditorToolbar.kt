@@ -288,7 +288,7 @@ private fun FormatButtonsContent(state: HyphenTextState) {
         val isCheckboxChecked = state.hasStyle(MarkupStyle.CheckboxChecked)
         FormatToggleButton(
             icon = R.drawable.check_box_24px,
-            contentDescription = if (isCheckboxChecked) "Mark as Undone" else "Mark as Done",
+            contentDescription = if (isCheckboxChecked) stringResource(R.string.ui_mark_undone) else stringResource(R.string.ui_mark_done),
             isActive = isCheckboxChecked,
             onClick = { state.toggleCheckbox() },
             enabled = state.hasStyle(MarkupStyle.CheckboxUnchecked) || isCheckboxChecked,

@@ -2,6 +2,8 @@
 
 package com.denser.june.presentation.components
 
+import com.denser.june.core.R
+import androidx.compose.ui.res.stringResource
 import android.net.Uri
 import android.view.LayoutInflater
 import androidx.annotation.OptIn
@@ -27,7 +29,6 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.ui.AspectRatioFrameLayout
 import androidx.media3.ui.PlayerView
-import com.denser.june.core.R
 import com.denser.june.core.utils.toHoursMinutesSeconds
 import com.denser.june.presentation.utils.rememberManagedExoPlayer
 import kotlinx.coroutines.delay
@@ -277,7 +278,7 @@ fun JuneVideoPlayer(
                 ) {
                     Icon(
                         painter = painterResource(if (isPlaying) R.drawable.pause_24px else R.drawable.play_arrow_24px),
-                        contentDescription = if (isPlaying) "Pause" else "Play",
+                        contentDescription = if (isPlaying) stringResource(R.string.ui_pause) else stringResource(R.string.ui_play),
                         modifier = Modifier.size(32.dp)
                     )
                 }
@@ -332,7 +333,7 @@ fun JuneVideoPlayer(
                             ) {
                                 Icon(
                                     painter = painterResource(if (isPlaying) R.drawable.pause_24px else R.drawable.play_arrow_24px),
-                                    contentDescription = if (isPlaying) "Pause" else "Play",
+                                    contentDescription = if (isPlaying) stringResource(R.string.ui_pause) else stringResource(R.string.ui_play),
                                     modifier = Modifier.size(28.dp)
                                 )
                             }
@@ -354,7 +355,7 @@ fun JuneVideoPlayer(
                             ) {
                                 Icon(
                                     painter = painterResource(if (isMuted) R.drawable.volume_off_24px else R.drawable.volume_up_24px),
-                                    contentDescription = if (isMuted) "Unmute" else "Mute",
+                                    contentDescription = if (isMuted) stringResource(R.string.ui_unmute) else stringResource(R.string.ui_mute),
                                     modifier = Modifier.size(28.dp)
                                 )
                             }

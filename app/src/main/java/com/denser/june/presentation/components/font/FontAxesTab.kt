@@ -1,5 +1,7 @@
 package com.denser.june.presentation.components.font
 
+import com.denser.june.core.R
+import androidx.compose.ui.res.stringResource
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.expandVertically
@@ -21,11 +23,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.denser.june.core.R
 import com.denser.june.presentation.theme.FontPresets
 import com.denser.june.core.domain.model.FontVariationConfig
 import com.denser.june.core.utils.FontUtils
@@ -426,7 +426,7 @@ fun FontAxesTab(
                         Spacer(Modifier.width(4.dp))
                         Icon(
                             painter = painterResource(R.drawable.keyboard_arrow_down_24px),
-                            contentDescription = if (showParametricAxes) "Collapse" else "Expand",
+                            contentDescription = if (showParametricAxes) stringResource(R.string.ui_collapse) else stringResource(R.string.ui_expand),
                             tint = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier
                                 .size(18.dp)

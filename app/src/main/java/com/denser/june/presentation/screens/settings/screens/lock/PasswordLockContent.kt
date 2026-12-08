@@ -177,7 +177,7 @@ fun PasswordLockContent(
                                 painter = painterResource(
                                     if (isPasswordVisible) R.drawable.visibility_off_24px else R.drawable.visibility_24px
                                 ),
-                                contentDescription = if (isPasswordVisible) "Hide password" else "Show password",
+                                contentDescription = if (isPasswordVisible) stringResource(R.string.ui_hide_password) else stringResource(R.string.ui_show_password),
                                 tint = MaterialTheme.colorScheme.onSurfaceVariant,
                                 modifier = Modifier.size(20.dp)
                             )

@@ -1,5 +1,7 @@
 package com.denser.june.presentation.components.journal
 
+import com.denser.june.core.R
+import androidx.compose.ui.res.stringResource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.*
@@ -9,11 +11,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.denser.june.core.R
 import com.denser.june.core.domain.model.Journal
 import com.denser.june.presentation.theme.LocalSyncEnabled
 
@@ -135,7 +135,7 @@ fun JournalActionButton(
                 actionIcon ?: if (isBookmarked) R.drawable.bookmark_added_24px_fill
                 else R.drawable.bookmark_24px
             ),
-            contentDescription = if (actionIcon != null) "Action" else stringResource(R.string.bookmark),
+            contentDescription = if (actionIcon != null) stringResource(R.string.ui_action) else stringResource(R.string.bookmark),
         )
     }
 }

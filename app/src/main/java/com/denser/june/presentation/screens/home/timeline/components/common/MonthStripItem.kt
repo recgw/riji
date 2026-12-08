@@ -1,5 +1,7 @@
 package com.denser.june.presentation.screens.home.timeline.components.common
 
+import com.denser.june.core.R
+import androidx.compose.ui.res.stringResource
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
@@ -14,7 +16,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.denser.june.core.R
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
@@ -77,7 +78,7 @@ fun MonthStripItem(
                 Spacer(Modifier.width(4.dp))
                 Icon(
                     painter = painterResource(R.drawable.keyboard_arrow_down_24px),
-                    contentDescription = if (isExpanded) "Collapse" else "Expand",
+                    contentDescription = if (isExpanded) stringResource(R.string.ui_collapse) else stringResource(R.string.ui_expand),
                     tint = contentColor,
                     modifier = Modifier
                         .size(18.dp)
@@ -87,4 +88,3 @@ fun MonthStripItem(
         }
     }
 }
-

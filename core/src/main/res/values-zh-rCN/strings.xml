@@ -762,4 +762,16 @@
     <string name="ui_ph_song_title">歌曲名称</string>
     <string name="ui_ph_artist_name">艺术家名称</string>
     <string name="ui_ph_album_name">专辑名称</string>
+    <string name="ui_play">播放</string>
+    <string name="ui_pause">暂停</string>
+    <string name="ui_collapse">收起</string>
+    <string name="ui_expand">展开</string>
+    <string name="ui_action">操作</string>
+    <string name="ui_unmute">取消静音</string>
+    <string name="ui_mute">静音</string>
+    <string name="ui_local_file">本地文件</string>
+    <string name="ui_mark_done">标记为已完成</string>
+    <string name="ui_mark_undone">标记为未完成</string>
+    <string name="ui_hide_password">隐藏密码</string>
+    <string name="ui_show_password">显示密码</string>
 </resources>

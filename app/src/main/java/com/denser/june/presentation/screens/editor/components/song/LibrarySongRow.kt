@@ -108,7 +108,7 @@ fun LibrarySongRow(
                             painter = painterResource(
                                 if (isLocal) R.drawable.folder_open_24px else R.drawable.link_24px
                             ),
-                            contentDescription = if (isLocal) "Local file" else "Link",
+                            contentDescription = if (isLocal) stringResource(R.string.ui_local_file) else stringResource(R.string.ui_link),
                             modifier = Modifier.size(13.dp),
                             tint = if (isLocal) MaterialTheme.colorScheme.onSecondaryContainer else MaterialTheme.colorScheme.onTertiaryContainer
                         )
